@@ -22,7 +22,7 @@ Proyek ini mendemonstrasikan otomatisasi preprocessing menggunakan skrip Python 
 # 📂 Struktur Repository
 
 ```text
-Eksperimen_SML_Aprilia-Melani/
+diabetes-mlops-data-pipeline/
 │
 ├── .github/
 │   └── workflows/
@@ -32,8 +32,8 @@ Eksperimen_SML_Aprilia-Melani/
 │   └── diabetes.csv
 │
 ├── preprocessing/
-│   ├── automate_Aprilia-Melani.py
-│   ├── Eksperimen_Aprilia-Melani.ipynb
+│   ├── preprocess.py
+│   ├── eda_experiment.ipynb
 │   ├── diabetes_preprocessing.csv
 │   └── diabetes_preprocessing/
 │       ├── X_train.csv
@@ -55,7 +55,7 @@ Eksperimen_SML_Aprilia-Melani/
 
 **Link Dataset**
 
-https://www.kaggle.com/datasets/mathchi/diabetes-data-set
+https://www.kaggle.com/datasets/iammustafatz/diabetes-prediction-dataset
 
 **Jumlah Data**
 
@@ -171,7 +171,7 @@ random_state = 42
 # 🤖 Menjalankan Script CLI
 
 ```bash
-python preprocessing/automate_Aprilia-Melani.py \
+python preprocessing/preprocess.py \
     --input diabetes_raw/diabetes.csv \
     --output preprocessing/diabetes_preprocessing \
     --target diabetes
@@ -229,7 +229,7 @@ pip install pandas numpy scikit-learn joblib matplotlib seaborn
 ## 2. Jalankan Script
 
 ```bash
-python preprocessing/automate_Aprilia-Melani.py \
+python preprocessing/preprocess.py \
     --input diabetes_raw/diabetes.csv \
     --output preprocessing/diabetes_preprocessing \
     --target diabetes
@@ -238,7 +238,7 @@ python preprocessing/automate_Aprilia-Melani.py \
 ## 3. Jalankan Notebook
 
 ```bash
-jupyter notebook preprocessing/Eksperimen_Aprilia-Melani.ipynb
+jupyter notebook preprocessing/eda_experiment.ipynb
 ```
 
 ---
@@ -246,10 +246,3 @@ jupyter notebook preprocessing/Eksperimen_Aprilia-Melani.ipynb
 # 👩‍💻 Pembuat
 
 **Aprilia Melani**
-
-Submission Dicoding — Belajar Machine Learning untuk Pemula 
----
-
-# 📄 Lisensi
-
-Proyek ini dibuat untuk keperluan pembelajaran sebagai bagian dari submission kursus Machine Learning.

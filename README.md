@@ -8,6 +8,15 @@ The project demonstrates automated preprocessing through a Python Command Line I
 
 ---
 
+## 🔗 End-to-End MLOps Architecture
+
+This repository serves as **Part 1 (Automated Data Pipeline)** of a complete two-part MLOps system for diabetes risk prediction:
+
+1. **Part 1 — Automated Data Pipeline (This Repo):** Exploratory Data Analysis (EDA), data deduplication, IQR outlier handling, feature encoding/scaling, and automated dataset artifact generation via GitHub Actions.
+2. **Part 2 — Model Training, CI/CD & Observability:** [diabetes-mlops-training-observability](https://github.com/apriliaaamelani>/diabetes-mlops-training-observability) — Automated model retraining with MLflow Projects, remote experiment tracking, Docker image publishing to Docker Hub, and real-time inference monitoring with Prometheus & Grafana.
+
+---
+
 # 🎯 Objectives
 
 1. Explore and understand the diabetes dataset.
@@ -22,7 +31,7 @@ The project demonstrates automated preprocessing through a Python Command Line I
 # 📂 Repository Structure
 
 ```text
-Eksperimen_SML_Aprilia-Melani/
+diabetes-mlops-data-pipeline/
 │
 ├── .github/
 │   └── workflows/
@@ -32,8 +41,8 @@ Eksperimen_SML_Aprilia-Melani/
 │   └── diabetes.csv
 │
 ├── preprocessing/
-│   ├── automate_Aprilia-Melani.py
-│   ├── Eksperimen_Aprilia-Melani.ipynb
+│   ├── .py
+│   ├── eda_experiment.ipynb
 │   ├── diabetes_preprocessing.csv
 │   └── diabetes_preprocessing/
 │       ├── X_train.csv
@@ -57,7 +66,7 @@ Kaggle
 
 **Dataset Link**
 
-https://www.kaggle.com/datasets/mathchi/diabetes-data-set
+https://www.kaggle.com/datasets/iammustafatz/diabetes-prediction-dataset
 
 **Dataset Size**
 
@@ -175,7 +184,7 @@ random_state = 42
 # 🤖 CLI Usage
 
 ```bash
-python preprocessing/automate_Aprilia-Melani.py \
+python preprocessing/preprocess.py \
     --input diabetes_raw/diabetes.csv \
     --output preprocessing/diabetes_preprocessing \
     --target diabetes
@@ -233,7 +242,7 @@ pip install pandas numpy scikit-learn joblib matplotlib seaborn
 ## 2. Run the Preprocessing Script
 
 ```bash
-python preprocessing/automate_Aprilia-Melani.py \
+python preprocessing/preprocess.py \
     --input diabetes_raw/diabetes.csv \
     --output preprocessing/diabetes_preprocessing \
     --target diabetes
@@ -242,7 +251,7 @@ python preprocessing/automate_Aprilia-Melani.py \
 ## 3. Open the EDA Notebook
 
 ```bash
-jupyter notebook preprocessing/Eksperimen_Aprilia-Melani.ipynb
+jupyter notebook preprocessing/eda_experiment.ipynb
 ```
 
 ---
@@ -250,11 +259,3 @@ jupyter notebook preprocessing/Eksperimen_Aprilia-Melani.ipynb
 # 👩‍💻 Author
 
 **Aprilia Melani**
-
-Submission: Dicoding — *Belajar Machine Learning untuk Pemula* 
-
----
-
-# 📄 License
-
-This project was created for educational purposes as part of a Machine Learning course submission.
