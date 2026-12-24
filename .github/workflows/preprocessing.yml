@@ -3,7 +3,7 @@ name: preprocessing
 on:
   push:
     paths:
-      - "automate_Aprilia-Melani.py"
+      - "preprocess.py"
       - "dataset/**"
   workflow_dispatch:
 
@@ -26,7 +26,7 @@ jobs:
 
     - name: Run preprocessing script
       run: |
-        python preprocessing/automate_Aprilia-Melani.py \
+        python preprocessing/preprocess.py \
           --input diabetes_raw/diabetes.csv \
           --output preprocessing \
           --target diabetes

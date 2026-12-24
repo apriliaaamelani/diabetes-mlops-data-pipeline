@@ -1,4 +1,4 @@
-# automate_Aprilia-Melani.py
+# preprocess.py
 """
 ===========================================================
 Automate Preprocessing - Aprilia Melani
@@ -7,7 +7,7 @@ Kriteria: SKILLED (3 pts)
 
 Cara menjalankan via CLI:
 
-python automate_Aprilia-Melani.py \
+python preprocess.py \
     --input diabetes_raw/diabetes.csv \
     --output preprocessing/diabetes_preprocessing \
     --target diabetes

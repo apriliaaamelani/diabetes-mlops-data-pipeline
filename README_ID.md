@@ -7,6 +7,13 @@ Repository ini berisi eksperimen machine learning untuk prediksi diabetes menggu
 Proyek ini mendemonstrasikan otomatisasi preprocessing menggunakan skrip Python berbasis Command Line Interface (CLI) serta otomatisasi CI/CD menggunakan GitHub Actions sehingga pipeline dapat dijalankan secara konsisten dan mudah direproduksi.
 
 ---
+## 🔗 Arsitektur MLOps End-to-End
+
+Repository ini merupakan **Bagian 1 (Pipeline Data Otomatis)** dari sistem MLOps yang terdiri dari dua bagian untuk prediksi risiko diabetes:
+
+1. **Bagian 1 — Pipeline Data Otomatis (Repository Ini):** Meliputi Analisis Data Eksploratif (EDA), penghapusan data duplikat, penanganan outlier menggunakan metode IQR, encoding dan scaling fitur, serta pembuatan artefak dataset secara otomatis melalui GitHub Actions.
+
+2. **Bagian 2 — Pelatihan Model, CI/CD & Observability:** [diabetes-mlops-training-observability](https://github.com/apriliaaamelani/diabetes-mlops-training-observability) — Meliputi pelatihan ulang model secara otomatis menggunakan MLflow Projects, pelacakan eksperimen secara remote, publikasi Docker image ke Docker Hub, serta pemantauan inferensi model secara real-time menggunakan Prometheus dan Grafana.
 
 # 🎯 Tujuan Eksperimen
 
